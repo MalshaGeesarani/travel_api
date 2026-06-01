@@ -32,7 +32,7 @@ class DestinationService :
 
         self.destinations[dest_id] = new_destination
         self.count += 1
-        return DestinationResponse(**new_destination) #DestinationResponse(name=new_destination["name"]
+        return DestinationResponse(**new_destination) #DestinationResponse(name=new_destination["name"] kwargs - key word argument
 
     def get_destination(self,dest_id : int)-> Optional[DestinationResponse]:
         if dest_id not in self.destinations:
